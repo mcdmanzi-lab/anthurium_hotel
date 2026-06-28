@@ -35,33 +35,16 @@ import {
 } from "lucide-react";
 
 // Paths to uploaded hotel images
-const photoHotel = "/src/assets/images/photo_hotel.jpg";
-const unnamedJpg = "/src/assets/images/unnamed.jpg";
-const unnamed1Jpg = "/src/assets/images/unnamed_1.jpg";
-const unnamedWebp = "/src/assets/images/unnamed.webp";
-const unnamed1Webp = "/src/assets/images/unnamed_1.webp";
-const unnamed2Webp = "/src/assets/images/unnamed_2.webp";
-const unnamed3Webp = "/src/assets/images/unnamed_3.webp";
-const unnamed4Webp = "/src/assets/images/unnamed_4.webp";
-
-// Real, newly uploaded high-quality images
-const unnamed5Webp = "/src/assets/images/unnamed_5.webp"; // Exterior
-const unnamed6Webp = "/src/assets/images/unnamed_6.webp"; // Bed / Bedroom 1
-const unnamed7Webp = "/src/assets/images/unnamed_7.webp"; // Bed / Bedroom 2
-const unnamed8Webp = "/src/assets/images/unnamed_8.webp"; // Bed / Bedroom 3
-const unnamed9Webp = "/src/assets/images/unnamed_9.webp"; // Bathroom
-const unnamed10Webp = "/src/assets/images/unnamed_10.webp"; // Restaurant / Dining
-
-const exteriorImg = unnamed5Webp;
-const interiorImg = unnamed6Webp;
+const exteriorImg = "/src/assets/images/anthurium-residential-hotel-exterior-10a9369c.jpg";
+const interiorImg = "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a1.jpg";
 
 const hotelSlideshowImages = [
-  { url: unnamed5Webp, title: "Anthurium Hotel Main Entry" },
-  { url: unnamed6Webp, title: "Standard Cozy Single Space" },
-  { url: unnamed9Webp, title: "Luxury Bath & Vanity Suite" },
-  { url: unnamed7Webp, title: "Deluxe Premium King Bedroom" },
-  { url: unnamed8Webp, title: "Executive VIP Elite Suite" },
-  { url: unnamed10Webp, title: "Authentic Premium Resto-Bar Dining" }
+  { url: exteriorImg, title: "Anthurium Hotel Main Entry" },
+  { url: interiorImg, title: "Standard Cozy Single Space" },
+  { url: "/src/assets/images/anthurium-residential-hotel-banio-10a936b3.jpg", title: "Luxury Bath & Vanity Suite" },
+  { url: "/src/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg", title: "Deluxe Premium King Bedroom" },
+  { url: "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg", title: "Executive VIP Elite Suite" },
+  { url: "/src/assets/images/anthurium-residential-hotel-restauracion-10a93694.jpg", title: "Authentic Premium Resto-Bar Dining" }
 ];
 
 export default function App() {
@@ -139,7 +122,7 @@ export default function App() {
       desc: "Perfect pocket-friendly room for Solo Travelers & Business Executives seeking optimal rest.",
       perks: ["Free High-Speed Wi-Fi", "Free Local Morning Coffee", "Wheelchair-Accessible Entrance", "Rain Shower"],
       size: "22 m²",
-      image: unnamed6Webp
+      image: interiorImg
     },
     {
       id: "deluxe-double",
@@ -148,7 +131,7 @@ export default function App() {
       desc: "Spacious layout with a king-size bed, excellent for families or long-stay remote workers.",
       perks: ["Free Daily Breakfast buffet", "Room Service", "Airport Shuttle Available", "Workplace Desk"],
       size: "34 m²",
-      image: unnamed7Webp
+      image: "/src/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg"
     },
     {
       id: "executive-elite",
@@ -163,7 +146,7 @@ export default function App() {
         "Guaranteed Late Checkout up to 1:00 PM"
       ],
       size: "48 m²",
-      image: unnamed8Webp
+      image: "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg"
     }
   ];
 
