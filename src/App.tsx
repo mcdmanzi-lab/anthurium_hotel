@@ -35,16 +35,16 @@ import {
 } from "lucide-react";
 
 // Paths to uploaded hotel images
-const exteriorImg = "/src/assets/images/anthurium-residential-hotel-exterior-10a9369c.jpg";
-const interiorImg = "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a1.jpg";
+const exteriorImg = "/assets/images/anthurium-residential-hotel-exterior-10a9369c.jpg";
+const interiorImg = "/assets/images/anthurium-residential-hotel-habitacion-10a936a1.jpg";
 
 const hotelSlideshowImages = [
   { url: exteriorImg, title: "Anthurium Hotel Main Entry" },
   { url: interiorImg, title: "Standard Cozy Single Space" },
-  { url: "/src/assets/images/anthurium-residential-hotel-banio-10a936b3.jpg", title: "Luxury Bath & Vanity Suite" },
-  { url: "/src/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg", title: "Deluxe Premium King Bedroom" },
-  { url: "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg", title: "Executive VIP Elite Suite" },
-  { url: "/src/assets/images/anthurium-residential-hotel-restauracion-10a93694.jpg", title: "Authentic Premium Resto-Bar Dining" }
+  { url: "/assets/images/anthurium-residential-hotel-banio-10a936b3.jpg", title: "Luxury Bath & Vanity Suite" },
+  { url: "/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg", title: "Deluxe Premium King Bedroom" },
+  { url: "/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg", title: "Executive VIP Elite Suite" },
+  { url: "/assets/images/anthurium-residential-hotel-restauracion-10a93694.jpg", title: "Authentic Premium Resto-Bar Dining" }
 ];
 
 export default function App() {
@@ -131,7 +131,7 @@ export default function App() {
       desc: "Spacious layout with a king-size bed, excellent for families or long-stay remote workers.",
       perks: ["Free Daily Breakfast buffet", "Room Service", "Airport Shuttle Available", "Workplace Desk"],
       size: "34 m²",
-      image: "/src/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg"
+      image: "/assets/images/anthurium-residential-hotel-habitacion-10a9369a.jpg"
     },
     {
       id: "executive-elite",
@@ -146,7 +146,7 @@ export default function App() {
         "Guaranteed Late Checkout up to 1:00 PM"
       ],
       size: "48 m²",
-      image: "/src/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg"
+      image: "/assets/images/anthurium-residential-hotel-habitacion-10a936a0.jpg"
     }
   ];
 
